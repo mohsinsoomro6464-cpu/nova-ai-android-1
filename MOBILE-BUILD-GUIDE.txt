@@ -1,0 +1,14 @@
+NOVA AI - BUILD APK USING ONLY AN ANDROID PHONE
+
+1. Open https://github.com in Chrome and sign in or create a free account.
+2. In GitHub, tap + then New repository. Name it nova-ai-android. Choose Private or Public, then Create repository.
+3. On the empty repository page, choose Add file > Upload files.
+4. Upload the CONTENTS of the extracted NOVA-AI folder, including the hidden .github folder and its workflows/android.yml file. If the mobile upload page hides dot-folders, use the GitHub website's Add file > Create new file and create .github/workflows/android.yml, then paste the workflow contents from this project.
+5. Commit the uploaded files to the main branch.
+6. Open the repository's Actions tab. Select Build NOVA Android APK. Tap Run workflow > Run workflow.
+7. Wait for the workflow to finish with a green check. Open that run, scroll to Artifacts, and download NOVA-debug-apk.
+8. Extract the downloaded artifact ZIP. It contains app-debug.apk. Tap it and allow Chrome/Files to install apps from this source if Android asks. Only install APKs you built from your own repository.
+
+If the Actions tab says workflows are disabled, enable Actions for the repository in Settings > Actions > General.
+
+IMPORTANT: This creates a debug APK for testing. It does not make the AI backend live by itself. The backend must be deployed separately and configured securely. Never put an OpenAI API key inside the APK or commit it to GitHub.
